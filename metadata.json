@@ -1,0 +1,8 @@
+
+{
+  "name": "AngoSoundFly Hub",
+  "description": "Um painel sofisticado e espaço de trabalho impulsionado por IA para gerir o projeto AngoSoundFly, com arquivos de conversas, roteiros de projeto e ligação direta ao co-piloto Gemini para desenvolvimento contínuo.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
